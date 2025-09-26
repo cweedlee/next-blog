@@ -1,14 +1,13 @@
-import PostList from "@/components/PostList";
+import { Button } from "@/components/Button";
+import { Card } from "@/components/Card";
 
 export default function Home() {
-  const queryProps = {
-    filter: { property: "featured", checkbox: { equals: true } },
-  };
   return (
     <div>
       <h1>Welcome to cweedlee blog</h1>
       <h2>Featured Posts</h2>
-      <PostList queryProps={queryProps} />
+      <Card>card content</Card>
+      <Button>card content</Button>
     </div>
   );
 }
